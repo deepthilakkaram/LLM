@@ -1,0 +1,22 @@
+body {
+  background: #3493aa;
+  color: white;
+  font-family: Arial;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #3493aa;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+th, td {
+  padding: 12px;
+  border-bottom: 1px solid #374151;
+}
+
+th {
+  background: #111827;
+}
